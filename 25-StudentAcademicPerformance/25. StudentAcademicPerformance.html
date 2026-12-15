@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Academic Performance Dashboard</title>
+<style>
+    body { font-family: Arial; background-color: #eef1f7; margin: 20px; }
+    h1 { text-align: center; color: navy; font-size: 28px; }
+    .container { display: flex; gap: 20px; }
+    .box { flex: 1; background-color: white; border: 1px solid gray; border-radius: 8px; padding: 15px; }
+    #result { background-color: white; border-radius: 8px; padding: 15px; margin-top: 15px; }
+    input, select { width: 90%; height: 30px; margin: 5px 0; padding: 3px; }
+    input:hover, select:hover { background-color: #e6ecff; }
+    .btn { background-color: navy; color: white; border: none; border-radius: 5px; padding: 10px 20px; cursor: pointer; }
+    .btn:hover { background-color: steelblue; }
+</style>
+</head>
+<body>
+
+<h1>Student Academic Performance Dashboard</h1>
+
+<div class="container">
+    <div class="box">
+        <h3>Student Details</h3>
+        Student Name:<br>
+        <input type="text" id="name" placeholder="Enter name" required><br>
+        Student ID:<br>
+        <input type="number" id="sid" placeholder="Enter ID" required><br>
+        Course:<br>
+        <select id="course">
+            <option>BCA</option>
+            <option>BCA (AI&amp;ML)</option>
+            <option>B.Tech</option>
+        </select><br><br>
+        Gender:<br>
+        <input type="radio" name="gender" value="Male" checked style="width:auto; height:auto;"> Male
+        <input type="radio" name="gender" value="Female" style="width:auto; height:auto;"> Female<br><br>
+        Subjects:<br>
+        <input type="checkbox" checked style="width:auto; height:auto;"> Maths
+        <input type="checkbox" checked style="width:auto; height:auto;"> Programming
+        <input type="checkbox" checked style="width:auto; height:auto;"> English
+    </div>
+
+    <div class="box">
+        <h3>Marks</h3>
+        Maths:<br>
+        <input type="number" id="m1" placeholder="Marks" min="0" max="100" required><br>
+        Programming:<br>
+        <input type="number" id="m2" placeholder="Marks" min="0" max="100" required><br>
+        English:<br>
+        <input type="number" id="m3" placeholder="Marks" min="0" max="100" required>
+    </div>
+</div>
+
+<br>
+<button class="btn" onclick="calculate()">Calculate</button>
+
+<div id="result"></div>
+
+<script>
+alert("Welcome to the Student Academic Performance Dashboard!");
+let want = confirm("Do you want to calculate your academic performance?");
+if (want) {
+    let n = prompt("Enter student's name:");
+    document.getElementById("name").value = n;
+}
+
+function calculate() {
+    let name = document.getElementById("name").value;
+    let sid = document.getElementById("sid").value;
+    let course = document.getElementById("course").value;
+    let gender = document.querySelector('input[name="gender"]:checked').value;
+    let m1 = Number(document.getElementById("m1").value);
+    let m2 = Number(document.getElementById("m2").value);
+    let m3 = Number(document.getElementById("m3").value);
+    let result = document.getElementById("result");
+
+    if (m1 < 0 || m1 > 100 || m2 < 0 || m2 > 100 || m3 < 0 || m3 > 100) {
+        result.innerHTML = "Error: Marks must be between 0 and 100.";
+        return;
+    }
+
+    let total = m1 + m2 + m3;
+    let average = total / 3;
+    let passedAll = m1 >= 40 && m2 >= 40 && m3 >= 40;
+
+    let grade;
+    if (average >= 90) {
+        grade = "A+";
+    } else if (average >= 80) {
+        grade = "A";
+    } else if (average >= 70) {
+        grade = "B";
+    } else if (average >= 60) {
+        grade = "C";
+    } else if (average >= 40) {
+        grade = "D";
+    } else {
+        grade = "Fail";
+    }
+
+    let eligible = passedAll ? "Eligible for next semester" : "Not eligible for next semester";
+
+    result.innerHTML = "Name: " + name + "<br>" +
+        "ID: " + sid + "<br>" +
+        "Course: " + course + "<br>" +
+        "Gender: " + gender + "<br>" +
+        "Total Marks: " + total + "<br>" +
+        "Average Marks: " + average.toFixed(2) + "<br>" +
+        "Grade: " + grade + "<br>" +
+        "Result: " + (passedAll ? "Pass" : "Fail") + "<br>" +
+        eligible;
+}
+</script>
+</body>
+</html>
