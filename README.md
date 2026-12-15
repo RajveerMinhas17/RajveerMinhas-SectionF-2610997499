@@ -1,15 +1,17 @@
-
-# Client-Side-Technology-Assignments
-
-HTML and CSS assignments for Client Side Technologies (CST), 1st semester.
+# Rajveer Minhas: Web Development Projects
 
 **Name:** Rajveer Minhas
 **Roll No:** 2610997499
 **Course:** BCA (AI/ML), Section-F, Chitkara University
 
-> ## 📌 Which folders belong to which CAP
-> - **CAP 1 → Folders `01` to `15`**
-> - **CAP 2 → Folders `16` onwards**
+---
+
+## 📌 Which folders belong to which CAP
+
+- **CAP 1:** Folders `01` to `15`
+- **CAP 2:** Folders `16` to `25`
+
+---
 
 ## CAP 1 Projects (Folders 01 to 15)
 
@@ -31,18 +33,30 @@ HTML and CSS assignments for Client Side Technologies (CST), 1st semester.
 | 14-CollegeWebsite | College website |
 | 15-ExploreTheWorld-TravelAgency | Travel agency website |
 
-## CAP 2 Projects (Folders 16 onwards)
+## CAP 2 Projects (Folders 16 to 25)
 
 | Folder | What it is |
 |--------|-----------|
 | 16-CollegeEventInformation | College event information webpage styled with an external CSS file (div, span) |
 | 17-EmployeeProfile | Employee profile webpage styled with fonts, borders, margin and padding |
+| 18-OnlineShoppingProductDisplay | Online shopping product display page |
+| 19-PersonalPortfolio | Personal portfolio website |
+| 20-NavigationMenu | Navigation menu |
+| 21-ShoppingStoreBilling | Shopping store billing page |
+| 22-UniversityStudentRecord | University student record page |
+| 23-OnlineFoodOrdering | Online food ordering page |
+| 24-StudentGradingSystem | Student grading system page |
+| 25-StudentAcademicPerformance | Student academic performance page |
+
+---
 
 ## How to run
 
 1. Download or clone the repo.
 2. Open any folder.
 3. Open its `index.html` in a browser (or use Live Server in VS Code).
+
+---
 
 ## Topics covered
 
