@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio</title>
+  <style>
+    .link:hover { background-color: orange; }
+    .btn:hover { opacity: 0.7; }
+    .card:hover { opacity: 0.7; }
+  </style>
+</head>
+<body style="margin: 0; font-family: Arial;">
+
+  <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; background-color: navy; padding: 15px;">
+    <a class="link" href="#home" style="color: white;">Home</a>
+    <a class="link" href="#about" style="color: white;">About</a>
+    <a class="link" href="#services" style="color: white;">Services</a>
+    <a class="link" href="#work" style="color: white;">My Work</a>
+    <a class="link" href="#contact" style="color: white;">Contact</a>
+  </div>
+
+  <div id="home" style="text-align: center; background-color: lightblue; padding: 40px;">
+    <h1>Rajveer Minhas</h1>
+    <p style="font-style: italic;">BCA (AI &amp; ML) Student</p>
+    <a href="#work"><button class="btn">See My Work</button></a>
+  </div>
+
+  <div id="about" style="padding: 20px;">
+    <h2>About Me</h2>
+    <p>I am a BCA (AI &amp; ML) student at Chitkara University. I like web design and my goal is to become a developer.</p>
+  </div>
+
+  <div id="services" style="padding: 20px;">
+    <h2>Services</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px;">
+    <div class="card" style="flex: 1; min-width: 200px; border: 2px solid navy; padding: 15px;">
+      <h3>Web Development</h3>
+      <p>I make simple webpages.</p>
+    </div>
+    <div class="card" style="flex: 1; min-width: 200px; border: 2px solid navy; padding: 15px;">
+      <h3>Python Programming</h3>
+      <p>I write beginner programs.</p>
+    </div>
+    <div class="card" style="flex: 1; min-width: 200px; border: 2px solid navy; padding: 15px;">
+      <h3>UI Designing</h3>
+      <p>I design clean layouts.</p>
+    </div>
+    </div>
+  </div>
+
+  <div id="work" style="padding: 20px;">
+    <h2>My Work</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px;">
+    <div class="card" style="flex: 1; min-width: 200px; border: 2px solid navy; padding: 15px;">
+      <img src="event.jpg" alt="College Event Page" width="150" height="150">
+      <h3>College Event Page</h3>
+      <p>A page about a college fest.</p>
+    </div>
+    <div class="card" style="flex: 1; min-width: 200px; border: 2px solid navy; padding: 15px;">
+      <img src="employee.jpg" alt="Employee Profile" width="150" height="150">
+      <h3>Employee Profile</h3>
+      <p>A page showing employee details.</p>
+    </div>
+    <div class="card" style="flex: 1; min-width: 200px; border: 2px solid navy; padding: 15px;">
+      <img src="raptor.jpg" alt="RAPTOR Flowcharts" width="150" height="150">
+      <h3>RAPTOR Flowcharts</h3>
+      <p>Beginner programs as flowcharts.</p>
+    </div>
+    </div>
+  </div>
+
+  <div style="padding: 20px;">
+    <h2>Testimonials</h2>
+    <p>"Very neat work." - Priya</p>
+    <p>"Easy to work with." - Aman</p>
+  </div>
+
+  <div id="contact" style="padding: 20px;">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Name"><br><br>
+      <input type="email" placeholder="Email"><br><br>
+      <input type="text" placeholder="Subject"><br><br>
+      <textarea rows="4" cols="30" placeholder="Message"></textarea><br><br>
+      <button class="btn">Send</button>
+    </form>
+  </div>
+
+  <div style="background-color: navy; color: white; text-align: center; padding: 15px;">
+    <p>Copyright 2026 Rajveer Minhas</p>
+    <a href="https://github.com/RajveerMinhas17" style="color: white;">GitHub</a>
+    <a href="#" style="color: white;">LinkedIn</a>
+  </div>
+
+</body>
+</html>

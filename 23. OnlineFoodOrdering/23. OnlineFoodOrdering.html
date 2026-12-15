@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Food Ordering and Billing System</title>
+</head>
+<body>
+<h1 style="text-align:center; color:navy;">Online Food Ordering and Billing System</h1>
+<p style="text-align:center;">Item IDs: 1 Burger, 2 Pizza, 3 Pasta, 4 Sandwich, 5 Coffee. Check the console (F12) too.</p>
+
+<script>
+let items = [
+    { id: 1, name: "Burger", price: 150, available: true },
+    { id: 2, name: "Pizza", price: 350, available: true },
+    { id: 3, name: "Pasta", price: 220, available: true },
+    { id: 4, name: "Sandwich", price: 120, available: true },
+    { id: 5, name: "Coffee", price: 90, available: false }
+];
+
+let n = 10;
+let s = "Food";
+let b = true;
+let nl = null;
+let u;
+let o = { a: 1 };
+let a = [1, 2];
+console.log(typeof n, typeof s, typeof b, typeof nl, typeof u, typeof o, Array.isArray(a));
+
+let customerName = prompt("Enter your name:");
+let itemId = Number(prompt("Enter item ID (1-5):"));
+let quantity = Number(prompt("Enter quantity:"));
+let isMember = confirm("Are you a registered member?");
+
+let item = items.find(i => i.id === itemId);
+console.log("Item found:", item);
+
+let names = items.filter(i => i.available).map(i => i.name);
+console.log("Available items:", names);
+
+let cheap = items.filter(i => i.price < 200);
+console.log("Items below 200:", cheap);
+
+items.forEach(i => {
+    if (i.available) console.log(i.name + " - " + i.price);
+});
+
+let totalValue = items.reduce((sum, i) => sum + i.price, 0);
+console.log("Total value of menu:", totalValue);
+
+let totalAmount = item.price * quantity;
+let isBig = totalAmount >= 500;
+let memberAndBig = isMember && totalAmount >= 500;
+console.log("Order >= 500:", isBig, " Member and >= 500:", memberAndBig);
+
+let discountPercent = totalAmount < 500 ? 0 : (isMember ? 15 : 5);
+let discount = totalAmount * discountPercent / 100;
+let finalAmount = totalAmount;
+finalAmount -= discount;
+
+alert("Customer: " + customerName +
+      "\nItem: " + item.name +
+      "\nQuantity: " + quantity +
+      "\nTotal: " + totalAmount +
+      "\nDiscount: " + discount +
+      "\nFinal Amount: " + finalAmount);
+</script>
+</body>
+</html>

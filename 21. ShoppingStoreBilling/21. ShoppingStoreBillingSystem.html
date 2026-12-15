@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shopping Store Billing System</title>
+</head>
+<body>
+<h1 style="text-align:center; color:navy;">Shopping Store Billing System</h1>
+<p style="text-align:center;">Answer the prompts. Check the console (F12) for data types.</p>
+
+<script>
+// Data types
+let num = 2000;
+let str = "Hello";
+let bool = true;
+let nothing = null;
+let notDefined;
+let obj = { name: "Aman" };
+let arr = [1, 2, 3];
+console.log(typeof num, typeof str, typeof bool, typeof nothing, typeof notDefined, typeof obj, Array.isArray(arr));
+
+let customerName = prompt("Enter customer name:");
+let purchaseAmount = Number(prompt("Enter purchase amount:"));
+let isPremium = confirm("Is the customer a premium member?");
+
+let membershipStatus = isPremium ? "Premium" : "Regular";
+let discountAmount = 0;
+let finalAmount = 0;
+
+let isBigPurchase = purchaseAmount >= 2000;
+let premiumAndBig = isPremium && purchaseAmount >= 2000;
+console.log("Purchase >= 2000:", isBigPurchase);
+console.log("Premium and purchase >= 2000:", premiumAndBig);
+
+let discountPercent = purchaseAmount < 2000 ? 0 : (isPremium ? 20 : 10);
+
+discountAmount = purchaseAmount * discountPercent / 100;
+finalAmount = purchaseAmount;
+finalAmount -= discountAmount;
+
+alert("Customer Name: " + customerName +
+      "\nPurchase Amount: " + purchaseAmount +
+      "\nMembership: " + membershipStatus +
+      "\nDiscount: " + discountAmount +
+      "\nFinal Amount: " + finalAmount);
+</script>
+</body>
+</html>
